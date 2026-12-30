@@ -1,0 +1,8 @@
+{
+ "keyframes": [0, 1.24, 2.36],
+ "events": [
+  {"name":"auto bloom","type":"bloom","start":0.32,"end":1.24,"count":9,"auto":{"center":1.8,"radius":0.28}},
+  {"name":"donor melt","type":"melt","start":1.52,"end":2.36,"donor":0.68,"skip_keyframes":true},
+  {"name":"ending bloom","type":"bloom","start":2.64,"end":3.0,"source_frame":14}
+ ]
+}

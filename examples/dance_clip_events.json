@@ -1,0 +1,82 @@
+{
+  "description": "Exact datamosh settings for the 14.354-second dance clip. Times are seconds; start is inclusive and end is the exclusive recovery keyframe.",
+  "fps": 48,
+  "quality": 3,
+  "intra_penalty": 10000,
+  "keyframes": [
+    0,
+    3.5,
+    6.5,
+    9.75,
+    13
+  ],
+  "events": [
+    {
+      "name": "P-frame bloom",
+      "type": "bloom",
+      "start": 2.5,
+      "end": 3.5,
+      "count": 12,
+      "auto": {
+        "center": 2.6,
+        "radius": 0.35
+      }
+    },
+    {
+      "name": "Jump melt",
+      "type": "melt",
+      "start": 5.5,
+      "end": 6.5,
+      "donor": 8.75
+    },
+    {
+      "name": "Bloom + jump melt",
+      "type": "sequence",
+      "start": 8.75,
+      "end": 9.75,
+      "segments": [
+        {
+          "type": "bloom",
+          "count": 14,
+          "auto": {
+            "center": 4,
+            "radius": 0.6
+          }
+        },
+        {
+          "type": "melt",
+          "donor": 12.25
+        }
+      ]
+    },
+    {
+      "name": "Jump melt + bloom",
+      "type": "sequence",
+      "start": 11.75,
+      "end": 13,
+      "segments": [
+        {
+          "type": "melt",
+          "count": 24,
+          "donor": 4
+        },
+        {
+          "type": "bloom",
+          "count": 12,
+          "auto": {
+            "center": 13.75,
+            "radius": 0.3
+          }
+        },
+        {
+          "type": "melt",
+          "donor": 4.5
+        }
+      ]
+    }
+  ],
+  "export": {
+    "crf": 18,
+    "preset": "slow"
+  }
+}
