@@ -1,0 +1,2 @@
+# Runtime dependency. FFmpeg (ffmpeg and ffprobe) must also be on PATH.
+numpy>=1.22
